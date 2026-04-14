@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto · ChronoLuxe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="relojes.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="nav-logo">◈</span>
+      <span class="nav-name">Chrono<em>Luxe</em></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="relojes_exhibicion.html" class="nav-link">Exhibición</a></li>
+      <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+      <li><a href="contacto.html" class="nav-link nav-cta">Reservar cita</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleSidebar()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="sidebar-logo">◈ ChronoLuxe</span>
+      <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+    </div>
+    <nav class="sidebar-nav">
+      <p class="sidebar-section-label">Menú</p>
+      <a href="relojes_exhibicion.html" class="sidebar-link">
+        <span class="sidebar-icon">◉</span> Exhibición
+      </a>
+      <a href="contacto.html" class="sidebar-link active">
+        <span class="sidebar-icon">◎</span> Contacto
+      </a>
+      <a href="contacto.html" class="sidebar-link">
+        <span class="sidebar-icon">◈</span> Reservar cita
+      </a>
+      <div class="sidebar-divider"></div>
+      <p class="sidebar-section-label">Colecciones</p>
+      <a href="relojes_exhibicion.html" class="sidebar-link"><span class="sidebar-icon">▸</span> Tourbillon</a>
+      <a href="relojes_exhibicion.html" class="sidebar-link"><span class="sidebar-icon">▸</span> Cronógrafos</a>
+      <a href="relojes_exhibicion.html" class="sidebar-link"><span class="sidebar-icon">▸</span> Dress Watches</a>
+    </nav>
+    <div class="sidebar-footer">
+      <p>Exhibición permanente</p>
+      <p>Barranquilla · Colombia</p>
+    </div>
+  </aside>
+  <div class="sidebar-overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+  <!-- CONTENIDO CONTACTO -->
+  <main class="main-content">
+    <div class="hero">
+      <p class="eyebrow">Atención personalizada</p>
+      <h1 class="hero-title">Contáctenos<br><em>con placer</em></h1>
+      <div class="divider"></div>
+    </div>
+
+    <div class="contact-layout">
+
+      <!-- Info -->
+      <div class="contact-info">
+        <div class="info-block">
+          <p class="info-label">Dirección</p>
+          <p class="info-value">Calle 72 #53-45, Piso 8<br>Barranquilla, Colombia</p>
+        </div>
+        <div class="info-block">
+          <p class="info-label">Teléfono</p>
+          <p class="info-value">+57 (5) 369 0000</p>
+        </div>
+        <div class="info-block">
+          <p class="info-label">Correo</p>
+          <p class="info-value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b3dbdcdfd2f3d0dbc1dcdddcdfc6cbd69dd0dc">[email&#160;protected]</a></p>
+        </div>
+        <div class="info-block">
+          <p class="info-label">Horario</p>
+          <p class="info-value">Lun – Vie: 9:00 – 18:00<br>Sáb: 10:00 – 15:00</p>
+        </div>
+        <div class="info-quote">
+          <p>"El tiempo es el lujo más escaso.<br><em>Inviértalo bien."</em></p>
+        </div>
+      </div>
+
+      <!-- Formulario -->
+      <div class="contact-form-wrap">
+        <p class="form-title">Reservar una cita</p>
+        <div class="form-group">
+          <label class="form-label">Nombre completo</label>
+          <input type="text" class="form-input" placeholder="Tu nombre"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Correo electrónico</label>
+          <input type="email" class="form-input" placeholder="correo@ejemplo.com"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Colección de interés</label>
+          <select class="form-input">
+            <option value="">Seleccionar colección</option>
+            <option>Tourbillon Céleste</option>
+            <option>Chronos Velocity</option>
+            <option>Calendrier Perpétuel</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Mensaje</label>
+          <textarea class="form-input form-textarea" placeholder="¿En qué podemos ayudarle?"></textarea>
+        </div>
+        <button class="form-submit">Enviar solicitud</button>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('open');
+      document.getElementById('overlay').classList.toggle('open');
+      document.body.classList.toggle('sidebar-open');
+    }
+
+    document.querySelector('.form-submit').addEventListener('click', function () {
+      const nombre = document.querySelector('input[type="text"]').value.trim();
+      const email  = document.querySelector('input[type="email"]').value.trim();
+      const coleccion = document.querySelector('select').value;
+
+      if (!nombre || !email) {
+        alert('Por favor completa al menos tu nombre y correo.');
+        return;
+      }
+
+      this.textContent = '✓ Solicitud enviada — le contactaremos pronto';
+      this.style.background = '#2a6e3f';
+      this.style.letterSpacing = '0.05em';
+      this.disabled = true;
+
+      // Reset form after 4 seconds
+      const btn = this;
+      setTimeout(() => {
+        document.querySelector('input[type="text"]').value = '';
+        document.querySelector('input[type="email"]').value = '';
+        document.querySelector('select').value = '';
+        document.querySelector('textarea').value = '';
+        btn.textContent = 'Enviar solicitud';
+        btn.style.background = '';
+        btn.style.letterSpacing = '';
+        btn.disabled = false;
+      }, 4000);
+    });
+  </script>
+</body>
+</html>

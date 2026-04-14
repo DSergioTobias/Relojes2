@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Colección · Exhibición</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="relojes.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="nav-logo">◈</span>
+      <span class="nav-name">Chrono<em>Luxe</em></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="relojes_exhibicion.html" class="nav-link active">Exhibición</a></li>
+      <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+      <li><a href="contacto.html" class="nav-link nav-cta">Reservar cita</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleSidebar()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <span class="sidebar-logo">◈ ChronoLuxe</span>
+      <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+    </div>
+    <nav class="sidebar-nav">
+      <p class="sidebar-section-label">Menú</p>
+      <a href="relojes_exhibicion.html" class="sidebar-link active">
+        <span class="sidebar-icon">◉</span> Exhibición
+      </a>
+      <a href="contacto.html" class="sidebar-link">
+        <span class="sidebar-icon">◎</span> Contacto
+      </a>
+      <a href="contacto.html" class="sidebar-link">
+        <span class="sidebar-icon">◈</span> Reservar cita
+      </a>
+      <div class="sidebar-divider"></div>
+      <p class="sidebar-section-label">Colecciones</p>
+      <a href="relojes_exhibicion.html" class="sidebar-link">
+        <span class="sidebar-icon">▸</span> Tourbillon
+      </a>
+      <a href="relojes_exhibicion.html" class="sidebar-link">
+        <span class="sidebar-icon">▸</span> Cronógrafos
+      </a>
+      <a href="relojes_exhibicion.html" class="sidebar-link">
+        <span class="sidebar-icon">▸</span> Dress Watches
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <p>Exhibición permanente</p>
+      <p>Barranquilla · Colombia</p>
+    </div>
+  </aside>
+  <div class="sidebar-overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main-content">
+    <div class="hero">
+      <p class="eyebrow">Colección de exhibición</p>
+      <h1 class="hero-title">El arte de medir<br><em>el tiempo</em></h1>
+      <div class="divider"></div>
+    </div>
+
+    <div class="grid">
+
+      <!-- Carta 1 -->
+      <div class="card">
+        <div class="watch-display">
+          <span class="badge badge-gold">Edición especial</span>
+          <svg class="watch-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+            <rect x="62" y="2" width="36" height="26" rx="6" fill="#C8A96E" opacity="0.9"/>
+            <rect x="67" y="6" width="26" height="18" rx="4" fill="#B8924A" opacity="0.5"/>
+            <rect x="62" y="132" width="36" height="26" rx="6" fill="#C8A96E" opacity="0.9"/>
+            <rect x="67" y="136" width="26" height="18" rx="4" fill="#B8924A" opacity="0.5"/>
+            <circle cx="80" cy="80" r="46" fill="#1A1410" stroke="#C8A96E" stroke-width="2"/>
+            <circle cx="80" cy="80" r="40" fill="#0D0B08" stroke="#A07830" stroke-width="0.5"/>
+            <circle cx="80" cy="80" r="36" fill="#0A0704"/>
+            <g stroke="#C8A96E" stroke-width="1.5"><line x1="80" y1="46" x2="80" y2="52"/><line x1="80" y1="108" x2="80" y2="114"/><line x1="46" y1="80" x2="52" y2="80"/><line x1="108" y1="80" x2="114" y2="80"/></g>
+            <text x="80" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#C8A96E">XII</text>
+            <text x="80" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#C8A96E">VI</text>
+            <text x="51" y="83" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#C8A96E">IX</text>
+            <text x="109" y="83" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#C8A96E">III</text>
+            <circle cx="80" cy="88" r="9" fill="none" stroke="#C8A96E" stroke-width="0.7" opacity="0.8"/>
+            <circle cx="80" cy="88" r="6" fill="none" stroke="#A07830" stroke-width="0.5"/>
+            <circle cx="80" cy="88" r="2" fill="#C8A96E"/>
+            <line x1="80" y1="80" x2="80" y2="58" stroke="#C8A96E" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="80" y1="80" x2="93" y2="75" stroke="#C8A96E" stroke-width="1" stroke-linecap="round"/>
+            <circle cx="80" cy="80" r="2" fill="#C8A96E"/>
+            <rect x="124" y="77" width="8" height="6" rx="2" fill="#B8924A"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <p class="brand">Maison Aurel</p>
+          <p class="model">Tourbillon Céleste</p>
+          <div class="specs">
+            <div class="spec-row"><span class="spec-label">Movimiento</span><span class="spec-val">Manual — 72h</span></div>
+            <div class="spec-row"><span class="spec-label">Caja</span><span class="spec-val">Oro rosa 18K · 40mm</span></div>
+            <div class="spec-row"><span class="spec-label">Cristal</span><span class="spec-val">Zafiro anti-reflejo</span></div>
+            <div class="spec-row"><span class="spec-label">Ref.</span><span class="spec-val">AU-T001-RG</span></div>
+          </div>
+          <div class="sep"></div>
+          <div class="price-row">
+            <span class="price">$48,500</span>
+            <a href="contacto.html" class="cta">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carta 2 -->
+      <div class="card">
+        <div class="watch-display">
+          <span class="badge badge-new">Nuevo</span>
+          <svg class="watch-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+            <rect x="62" y="2" width="36" height="26" rx="6" fill="#2A2A2A" opacity="0.9"/>
+            <rect x="67" y="6" width="26" height="18" rx="4" fill="#1A1A1A" opacity="0.5"/>
+            <rect x="62" y="132" width="36" height="26" rx="6" fill="#2A2A2A" opacity="0.9"/>
+            <rect x="67" y="136" width="26" height="18" rx="4" fill="#1A1A1A" opacity="0.5"/>
+            <circle cx="80" cy="80" r="46" fill="#1C1C1C" stroke="#444" stroke-width="1.5"/>
+            <circle cx="80" cy="80" r="40" fill="#111" stroke="#333" stroke-width="0.5"/>
+            <circle cx="80" cy="80" r="36" fill="#0E0E0E"/>
+            <circle cx="80" cy="80" r="34" fill="none" stroke="#E03030" stroke-width="1.5" stroke-dasharray="2 4"/>
+            <circle cx="80" cy="60" r="9" fill="none" stroke="#333" stroke-width="0.7"/>
+            <circle cx="62" cy="88" r="7" fill="none" stroke="#333" stroke-width="0.7"/>
+            <circle cx="98" cy="88" r="7" fill="none" stroke="#333" stroke-width="0.7"/>
+            <line x1="80" y1="60" x2="80" y2="53" stroke="#E03030" stroke-width="1" stroke-linecap="round"/>
+            <line x1="62" y1="88" x2="58" y2="85" stroke="#CCC" stroke-width="0.8" stroke-linecap="round"/>
+            <line x1="98" y1="88" x2="102" y2="85" stroke="#CCC" stroke-width="0.8" stroke-linecap="round"/>
+            <text x="80" y="78" text-anchor="middle" font-family="'Josefin Sans',sans-serif" font-size="5.5" fill="#888" letter-spacing="2">CHRONO</text>
+            <text x="80" y="85" text-anchor="middle" font-family="Georgia,serif" font-size="4.5" fill="#555">SWISS MADE</text>
+            <line x1="80" y1="80" x2="72" y2="52" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="80" y1="80" x2="96" y2="72" stroke="white" stroke-width="1" stroke-linecap="round"/>
+            <line x1="80" y1="80" x2="76" y2="100" stroke="#E03030" stroke-width="0.8" stroke-linecap="round"/>
+            <circle cx="80" cy="80" r="2.5" fill="#E03030"/>
+            <rect x="124" y="68" width="7" height="5" rx="2" fill="#333"/>
+            <rect x="124" y="87" width="7" height="5" rx="2" fill="#333"/>
+            <rect x="124" y="77" width="8" height="6" rx="2" fill="#333"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <p class="brand">Vantier Sport</p>
+          <p class="model">Chronos Velocity</p>
+          <div class="specs">
+            <div class="spec-row"><span class="spec-label">Movimiento</span><span class="spec-val">Automático — 50h</span></div>
+            <div class="spec-row"><span class="spec-label">Caja</span><span class="spec-val">Acero PVD · 42mm</span></div>
+            <div class="spec-row"><span class="spec-label">Cristal</span><span class="spec-val">Zafiro convexo</span></div>
+            <div class="spec-row"><span class="spec-label">Ref.</span><span class="spec-val">VS-C200-BK</span></div>
+          </div>
+          <div class="sep"></div>
+          <div class="price-row">
+            <span class="price">$12,800</span>
+            <a href="contacto.html" class="cta">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carta 3 -->
+      <div class="card">
+        <div class="watch-display">
+          <span class="badge badge-ltd">Limitado</span>
+          <svg class="watch-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+            <rect x="63" y="2" width="34" height="26" rx="5" fill="#8B4513" opacity="0.9"/>
+            <rect x="68" y="5" width="24" height="20" rx="3" fill="#6B3410" opacity="0.6"/>
+            <line x1="66" y1="10" x2="94" y2="10" stroke="#5A2D0C" stroke-width="0.5" opacity="0.4"/>
+            <line x1="66" y1="14" x2="94" y2="14" stroke="#5A2D0C" stroke-width="0.5" opacity="0.4"/>
+            <line x1="66" y1="18" x2="94" y2="18" stroke="#5A2D0C" stroke-width="0.5" opacity="0.4"/>
+            <rect x="63" y="132" width="34" height="26" rx="5" fill="#8B4513" opacity="0.9"/>
+            <rect x="68" y="135" width="24" height="20" rx="3" fill="#6B3410" opacity="0.6"/>
+            <line x1="66" y1="140" x2="94" y2="140" stroke="#5A2D0C" stroke-width="0.5" opacity="0.4"/>
+            <line x1="66" y1="144" x2="94" y2="144" stroke="#5A2D0C" stroke-width="0.5" opacity="0.4"/>
+            <line x1="66" y1="148" x2="94" y2="148" stroke="#5A2D0C" stroke-width="0.5" opacity="0.4"/>
+            <ellipse cx="80" cy="80" rx="44" ry="46" fill="#F2EDE0" stroke="#DDD0B0" stroke-width="1.5"/>
+            <ellipse cx="80" cy="80" rx="39" ry="41" fill="#FEFCF6" stroke="#E8D898" stroke-width="0.5"/>
+            <ellipse cx="80" cy="80" rx="35" ry="37" fill="#FDFAF0"/>
+            <g fill="#B8963E">
+              <rect x="78.5" y="44" width="3" height="8" rx="1"/>
+              <rect x="78.5" y="108" width="3" height="8" rx="1"/>
+              <rect x="42" y="78.5" width="8" height="3" rx="1"/>
+              <rect x="110" y="78.5" width="8" height="3" rx="1"/>
+            </g>
+            <text x="80" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="5.5" fill="#8B7340" font-style="italic">Élandre</text>
+            <text x="80" y="91" text-anchor="middle" font-family="Georgia,serif" font-size="4" fill="#B0A070" letter-spacing="1">GENÈVE</text>
+            <path d="M80 80 L77 58 L80 62 L83 58 Z" fill="#8B6914"/>
+            <path d="M80 80 L78 72 L92 76 L89 78 Z" fill="#8B6914"/>
+            <circle cx="80" cy="80" r="2" fill="#B8963E"/>
+            <rect x="123" y="77.5" width="8" height="5" rx="2" fill="#C8A84E"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <p class="brand">Élandre Genève</p>
+          <p class="model">Calendrier Perpétuel</p>
+          <div class="specs">
+            <div class="spec-row"><span class="spec-label">Movimiento</span><span class="spec-val">Manual — calibre 5L</span></div>
+            <div class="spec-row"><span class="spec-label">Caja</span><span class="spec-val">Platino · 38mm</span></div>
+            <div class="spec-row"><span class="spec-label">Esfera</span><span class="spec-val">Marfil guilloché</span></div>
+            <div class="spec-row"><span class="spec-label">Ref.</span><span class="spec-val">EL-CP38-PT</span></div>
+          </div>
+          <div class="sep"></div>
+          <div class="price-row">
+            <span class="price">$124,000</span>
+            <a href="contacto.html" class="cta">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- CARRUSEL -->
+    <section class="carousel-section">
+      <div class="carousel-header">
+        <p class="eyebrow">Galería de maestría</p>
+        <h2 class="carousel-title">Detalles que <em>enamoran</em></h2>
+      </div>
+
+      <div class="carousel-wrapper">
+        <button class="carousel-btn carousel-btn--prev" id="prevBtn" aria-label="Anterior">&#8592;</button>
+
+        <div class="carousel-track-outer">
+          <div class="carousel-track" id="carouselTrack">
+
+            <!-- Slide 1 -->
+            <div class="carousel-slide">
+              <div class="slide-visual slide-visual--dark">
+                <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="220" fill="#0A0704"/>
+                  <!-- Tourbillon close-up -->
+                  <circle cx="150" cy="110" r="80" fill="none" stroke="#C8A96E" stroke-width="0.5" opacity="0.3"/>
+                  <circle cx="150" cy="110" r="55" fill="none" stroke="#C8A96E" stroke-width="1" opacity="0.5"/>
+                  <circle cx="150" cy="110" r="35" fill="#111008" stroke="#C8A96E" stroke-width="1.5"/>
+                  <circle cx="150" cy="110" r="22" fill="none" stroke="#A07830" stroke-width="0.8"/>
+                  <circle cx="150" cy="110" r="12" fill="none" stroke="#C8A96E" stroke-width="0.6"/>
+                  <circle cx="150" cy="110" r="5" fill="#C8A96E"/>
+                  <!-- radial spokes -->
+                  <g stroke="#C8A96E" stroke-width="0.4" opacity="0.4">
+                    <line x1="150" y1="88" x2="150" y2="75"/><line x1="150" y1="132" x2="150" y2="145"/>
+                    <line x1="128" y1="110" x2="115" y2="110"/><line x1="172" y1="110" x2="185" y2="110"/>
+                    <line x1="134.5" y1="94.5" x2="125" y2="85"/><line x1="165.5" y1="125.5" x2="175" y2="135"/>
+                    <line x1="165.5" y1="94.5" x2="175" y2="85"/><line x1="134.5" y1="125.5" x2="125" y2="135"/>
+                  </g>
+                  <!-- decorative ticks outer ring -->
+                  <g stroke="#C8A96E" stroke-width="1" opacity="0.6">
+                    <line x1="150" y1="30" x2="150" y2="38"/><line x1="150" y1="182" x2="150" y2="190"/>
+                    <line x1="70" y1="110" x2="78" y2="110"/><line x1="222" y1="110" x2="230" y2="110"/>
+                  </g>
+                  <text x="150" y="168" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#C8A96E" opacity="0.7" letter-spacing="3">TOURBILLON</text>
+                </svg>
+              </div>
+              <div class="slide-info">
+                <p class="slide-tag">Mecanismo</p>
+                <p class="slide-name">El corazón del tourbillon</p>
+                <p class="slide-desc">Un carrusel de precisión que compensa los efectos de la gravedad. Cada revolución toma exactamente 60 segundos.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+              <div class="slide-visual slide-visual--light">
+                <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="220" fill="#F8F5EE"/>
+                  <!-- Dial guilloché pattern -->
+                  <circle cx="150" cy="110" r="90" fill="#FDFAF0" stroke="#E8D898" stroke-width="1"/>
+                  <circle cx="150" cy="110" r="75" fill="none" stroke="#E8D898" stroke-width="0.4" opacity="0.6"/>
+                  <circle cx="150" cy="110" r="60" fill="none" stroke="#E8D898" stroke-width="0.4" opacity="0.4"/>
+                  <circle cx="150" cy="110" r="45" fill="none" stroke="#E8D898" stroke-width="0.3" opacity="0.3"/>
+                  <!-- sunburst lines -->
+                  <g stroke="#D4BC74" stroke-width="0.3" opacity="0.35">
+                    <line x1="150" y1="20" x2="150" y2="200"/>
+                    <line x1="60" y1="110" x2="240" y2="110"/>
+                    <line x1="86.3" y1="46.3" x2="213.7" y2="173.7"/>
+                    <line x1="213.7" y1="46.3" x2="86.3" y2="173.7"/>
+                    <line x1="70" y1="78" x2="230" y2="142"/>
+                    <line x1="70" y1="142" x2="230" y2="78"/>
+                    <line x1="110" y1="30" x2="190" y2="190"/>
+                    <line x1="190" y1="30" x2="110" y2="190"/>
+                  </g>
+                  <!-- indices -->
+                  <g fill="#B8963E">
+                    <rect x="148" y="22" width="4" height="10" rx="1"/>
+                    <rect x="148" y="188" width="4" height="10" rx="1"/>
+                    <rect x="22" y="108" width="10" height="4" rx="1"/>
+                    <rect x="268" y="108" width="10" height="4" rx="1"/>
+                  </g>
+                  <text x="150" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#8B7340" font-style="italic">Élandre</text>
+                  <text x="150" y="128" text-anchor="middle" font-family="Georgia,serif" font-size="6" fill="#C8A060" letter-spacing="2">GENÈVE · EST. 1887</text>
+                  <!-- dauphine hands -->
+                  <path d="M150 110 L146 60 L150 70 L154 60 Z" fill="#8B6914" opacity="0.9"/>
+                  <path d="M150 110 L147 82 L182 100 L178 106 Z" fill="#8B6914" opacity="0.9"/>
+                  <circle cx="150" cy="110" r="4" fill="#B8963E"/>
+                </svg>
+              </div>
+              <div class="slide-info">
+                <p class="slide-tag">Esfera</p>
+                <p class="slide-name">Guilloché hecho a mano</p>
+                <p class="slide-desc">El motivo de rayos de sol es grabado manualmente con un torno de rose engine. Requiere 6 horas de trabajo artesanal.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+              <div class="slide-visual slide-visual--dark">
+                <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="220" fill="#111"/>
+                  <!-- Chronograph sub-dials -->
+                  <circle cx="150" cy="110" r="88" fill="#0E0E0E" stroke="#333" stroke-width="1"/>
+                  <!-- tachymeter ring -->
+                  <circle cx="150" cy="110" r="82" fill="none" stroke="#E03030" stroke-width="2" stroke-dasharray="3 5"/>
+                  <!-- sub dials -->
+                  <circle cx="150" cy="72" r="22" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1"/>
+                  <circle cx="112" cy="122" r="18" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1"/>
+                  <circle cx="188" cy="122" r="18" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1"/>
+                  <!-- sub-hands -->
+                  <line x1="150" y1="72" x2="150" y2="53" stroke="#E03030" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="112" y1="122" x2="106" y2="108" stroke="#999" stroke-width="1" stroke-linecap="round"/>
+                  <line x1="188" y1="122" x2="196" y2="110" stroke="#999" stroke-width="1" stroke-linecap="round"/>
+                  <!-- hour markers -->
+                  <g stroke="#444" stroke-width="1">
+                    <line x1="150" y1="24" x2="150" y2="30"/><line x1="150" y1="190" x2="150" y2="196"/>
+                    <line x1="62" y1="110" x2="68" y2="110"/><line x1="232" y1="110" x2="238" y2="110"/>
+                  </g>
+                  <!-- main hands -->
+                  <line x1="150" y1="110" x2="138" y2="48" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="150" y1="110" x2="196" y2="88" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="150" y1="110" x2="144" y2="145" stroke="#E03030" stroke-width="1" stroke-linecap="round"/>
+                  <circle cx="150" cy="110" r="4" fill="#E03030"/>
+                  <circle cx="150" cy="110" r="2" fill="white"/>
+                  <text x="150" y="163" text-anchor="middle" font-family="'Josefin Sans',sans-serif" font-size="7" fill="#555" letter-spacing="3">VANTIER SPORT</text>
+                  <!-- pushers -->
+                  <rect x="236" y="90" width="10" height="7" rx="2" fill="#222"/>
+                  <rect x="236" y="113" width="10" height="7" rx="2" fill="#222"/>
+                </svg>
+              </div>
+              <div class="slide-info">
+                <p class="slide-tag">Función</p>
+                <p class="slide-name">Cronógrafo de competición</p>
+                <p class="slide-desc">Tres sub-esferas para horas, minutos y segundos del crono. El anillo taquímetro permite medir velocidad en tiempo real.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-slide">
+              <div class="slide-visual slide-visual--gold">
+                <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="220" fill="#1A1208"/>
+                  <!-- case side profile / bracelet links -->
+                  <rect x="80" y="60" width="140" height="100" rx="18" fill="#C8A96E" stroke="#A07830" stroke-width="1"/>
+                  <rect x="88" y="68" width="124" height="84" rx="14" fill="#B89050"/>
+                  <!-- brushed horizontal lines on case -->
+                  <g stroke="#D4BC74" stroke-width="0.3" opacity="0.5">
+                    <line x1="88" y1="75" x2="212" y2="75"/>
+                    <line x1="88" y1="80" x2="212" y2="80"/>
+                    <line x1="88" y1="85" x2="212" y2="85"/>
+                    <line x1="88" y1="90" x2="212" y2="90"/>
+                    <line x1="88" y1="95" x2="212" y2="95"/>
+                    <line x1="88" y1="100" x2="212" y2="100"/>
+                    <line x1="88" y1="105" x2="212" y2="105"/>
+                    <line x1="88" y1="110" x2="212" y2="110"/>
+                    <line x1="88" y1="115" x2="212" y2="115"/>
+                    <line x1="88" y1="120" x2="212" y2="120"/>
+                    <line x1="88" y1="125" x2="212" y2="125"/>
+                    <line x1="88" y1="130" x2="212" y2="130"/>
+                    <line x1="88" y1="135" x2="212" y2="135"/>
+                    <line x1="88" y1="140" x2="212" y2="140"/>
+                    <line x1="88" y1="145" x2="212" y2="145"/>
+                  </g>
+                  <!-- polished bevels -->
+                  <rect x="80" y="60" width="140" height="8" rx="4" fill="#E0C080" opacity="0.7"/>
+                  <rect x="80" y="152" width="140" height="8" rx="4" fill="#9A7828" opacity="0.5"/>
+                  <!-- crown -->
+                  <rect x="218" y="102" width="14" height="16" rx="4" fill="#C8A96E" stroke="#A07830" stroke-width="0.8"/>
+                  <line x1="222" y1="107" x2="228" y2="107" stroke="#A07830" stroke-width="0.5"/>
+                  <line x1="222" y1="110" x2="228" y2="110" stroke="#A07830" stroke-width="0.5"/>
+                  <line x1="222" y1="113" x2="228" y2="113" stroke="#A07830" stroke-width="0.5"/>
+                  <!-- engrave on case side -->
+                  <text x="150" y="115" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#7A5820" font-style="italic" opacity="0.8">18K Rose Gold</text>
+                </svg>
+              </div>
+              <div class="slide-info">
+                <p class="slide-tag">Material</p>
+                <p class="slide-name">Caja en oro rosa 18K</p>
+                <p class="slide-desc">Fabricada en oro rosa de 18 quilates con acabado mixto: flancos pulidos a espejo y parte superior satinada en cepillado vertical.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-slide">
+              <div class="slide-visual slide-visual--light">
+                <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="220" fill="#F0EDE8"/>
+                  <!-- Sapphire crystal cross section / layers -->
+                  <!-- crystal shape -->
+                  <ellipse cx="150" cy="85" rx="85" ry="28" fill="#D8ECF8" stroke="#A8CCE8" stroke-width="1" opacity="0.85"/>
+                  <ellipse cx="150" cy="82" rx="80" ry="22" fill="#E8F4FC" stroke="#C0D8EE" stroke-width="0.5" opacity="0.7"/>
+                  <ellipse cx="150" cy="80" rx="74" ry="17" fill="#F0F8FF" opacity="0.5"/>
+                  <!-- reflection glint -->
+                  <ellipse cx="118" cy="74" rx="22" ry="6" fill="white" opacity="0.45" transform="rotate(-15 118 74)"/>
+                  <!-- AR coating layers label lines -->
+                  <line x1="240" y1="57" x2="210" y2="70" stroke="#888" stroke-width="0.5"/>
+                  <line x1="240" y1="70" x2="210" y2="80" stroke="#888" stroke-width="0.5"/>
+                  <line x1="240" y1="83" x2="210" y2="90" stroke="#888" stroke-width="0.5"/>
+                  <text x="245" y="60" font-family="'Josefin Sans',sans-serif" font-size="7" fill="#888">AR coating</text>
+                  <text x="245" y="73" font-family="'Josefin Sans',sans-serif" font-size="7" fill="#888">Zafiro · 3.2mm</text>
+                  <text x="245" y="86" font-family="'Josefin Sans',sans-serif" font-size="7" fill="#888">Base anti-reflejo</text>
+                  <!-- mohs scale bar -->
+                  <rect x="60" y="145" width="180" height="8" rx="4" fill="#E0D8C8"/>
+                  <rect x="60" y="145" width="162" height="8" rx="4" fill="#B8963E" opacity="0.7"/>
+                  <text x="60" y="168" font-family="'Josefin Sans',sans-serif" font-size="7" fill="#888">Dureza Mohs</text>
+                  <text x="230" y="168" font-family="'Josefin Sans',sans-serif" font-size="8" fill="#8B6914" text-anchor="end">9 / 10</text>
+                  <text x="150" y="195" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#888" font-style="italic">Sólo el diamante es más duro</text>
+                </svg>
+              </div>
+              <div class="slide-info">
+                <p class="slide-tag">Cristal</p>
+                <p class="slide-name">Zafiro anti-reflejo</p>
+                <p class="slide-desc">Con una dureza de 9 en la escala Mohs, el cristal de zafiro es virtualmente inrrayable. El recubrimiento AR elimina el 99% de reflejos.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <button class="carousel-btn carousel-btn--next" id="nextBtn" aria-label="Siguiente">&#8594;</button>
+      </div>
+
+      <!-- Dots -->
+      <div class="carousel-dots" id="carouselDots">
+        <button class="dot active" onclick="goToSlide(0)"></button>
+        <button class="dot" onclick="goToSlide(1)"></button>
+        <button class="dot" onclick="goToSlide(2)"></button>
+        <button class="dot" onclick="goToSlide(3)"></button>
+        <button class="dot" onclick="goToSlide(4)"></button>
+      </div>
+    </section>
+
+    <p class="footer-note">Relojes disponibles bajo cita previa &nbsp;·&nbsp; Exhibición permanente</p>
+  </main>
+
+  <script>
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('open');
+      document.getElementById('overlay').classList.toggle('open');
+      document.body.classList.toggle('sidebar-open');
+    }
+
+    // Carousel
+    let current = 0;
+    const total = 5;
+    const track = document.getElementById('carouselTrack');
+    const dots = document.querySelectorAll('.dot');
+
+    function goToSlide(n) {
+      current = (n + total) % total;
+      track.style.transform = 'translateX(-' + (current * 100) + '%)';
+      dots.forEach((d, i) => d.classList.toggle('active', i === current));
+    }
+
+    document.getElementById('prevBtn').addEventListener('click', () => goToSlide(current - 1));
+    document.getElementById('nextBtn').addEventListener('click', () => goToSlide(current + 1));
+
+    let timer = setInterval(() => goToSlide(current + 1), 4500);
+    document.querySelector('.carousel-wrapper').addEventListener('mouseenter', () => clearInterval(timer));
+    document.querySelector('.carousel-wrapper').addEventListener('mouseleave', () => {
+      timer = setInterval(() => goToSlide(current + 1), 4500);
+    });
+
+    let startX = 0;
+    track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; });
+    track.addEventListener('touchend', e => {
+      const diff = startX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 40) goToSlide(diff > 0 ? current + 1 : current - 1);
+    });
+  </script>
+</body>
+</html>
